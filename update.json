@@ -1,0 +1,9 @@
+{
+  "version": "0.3.0",
+  "sha256": "7024335162bbe7bcbf362ff6b5976e3e029b1f841e964ede34ebaa3d11bff419",
+  "notes": [
+    "MakuLabs is now an app, with your alerts and settings in one window",
+    "Clicking a pop-up opens the app",
+    "New versions can be installed from Settings"
+  ]
+}
