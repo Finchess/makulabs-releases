@@ -1,9 +1,12 @@
 {
-    "version":  "0.3.1",
-    "sha256":  "52c7a9f5d4404002861f8af94915f174417cc86508a5ebceb49e12d8a451c171",
+    "version":  "0.6.0",
+    "sha256":  "6617bc91b6d26a1107308e113dd98ef4817ab2be2c27333878eca260fef9b859",
     "notes":  [
-                  "No more false alarm when a program, such as Parsec, opens a web link",
-                  "Alerts when a command that downloads and runs code is pasted into an open PowerShell window"
+                  "Shows what Microsoft Defender found, and warns you if Defender is turned off",
+                  "Notices new Windows services, scheduled tasks and hidden startup entries",
+                  "A timeline for each alert, plus search in older alerts and a copy button",
+                  "Alerts marked as safe stay that way after a restart",
+                  "A new look and icon, and a \"This is safe\" button on alerts"
               ],
-    "signature":  "7Vl+FQOPTAjT9AYguv7tkXG96vlIR37nOgRgpVcdxNdiPyhUCUTX4GsTfE6S8q7EktUgdFer1YfA5d7SmNpsDg=="
+    "signature":  "EhGEd36PXJvs5plf6PVARQHk5MxvhnzElh3rgrt6P8j2MpY8NXrI4maWfCYvKe+S73vG0Vnb7MmDPM5VApXQAQ=="
 }
