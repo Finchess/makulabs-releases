@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
-  "sha256": "7024335162bbe7bcbf362ff6b5976e3e029b1f841e964ede34ebaa3d11bff419",
-  "notes": [
-    "MakuLabs is now an app, with your alerts and settings in one window",
-    "Clicking a pop-up opens the app",
-    "New versions can be installed from Settings"
-  ]
+    "version":  "0.3.1",
+    "sha256":  "52c7a9f5d4404002861f8af94915f174417cc86508a5ebceb49e12d8a451c171",
+    "notes":  [
+                  "No more false alarm when a program, such as Parsec, opens a web link",
+                  "Alerts when a command that downloads and runs code is pasted into an open PowerShell window"
+              ],
+    "signature":  "7Vl+FQOPTAjT9AYguv7tkXG96vlIR37nOgRgpVcdxNdiPyhUCUTX4GsTfE6S8q7EktUgdFer1YfA5d7SmNpsDg=="
 }
