@@ -1,10 +1,12 @@
 {
-    "version":  "0.7.0",
-    "sha256":  "bf37ef9cf8a50f81f51394d744e9e05176530c735929b02a6a740850346c8f63",
+    "version":  "0.8.0",
+    "sha256":  "dc33490f19c38694736276e6151235171774fb4149b10bd089e3dfcbd7328833",
     "notes":  [
-                  "An icon next to the clock shows whether MakuLabs is watching. Closing the window leaves it there",
-                  "A new Online page shows which programs went online. Where they connected is not listed",
-                  "Going online now adds to an alert when the same program did other suspicious things"
+                  "New downloads and unknown programs are checked for known malware patterns",
+                  "A new Scan page checks any folder or drive you choose. It only looks, and changes nothing",
+                  "MakuLabs downloads new patterns from GitHub once a week. Nothing about your files is sent",
+                  "Alerts name the attack technique from MITRE ATT\u0026CK, and Settings lists what MakuLabs looks for",
+                  "Mark alerts as done to clear them from your list, with Undo. The worst alerts come first, and exact repeats show once"
               ],
-    "signature":  "nnzgmXqEnmkuPDIQ5fa/EkTvbJQEpVJZux4lLQK/3MdH7VNwWiX+uH773RvpDS7tRu11Y83vQynfBo6nhhReDw=="
+    "signature":  "/jwrccnFzqZH0mfV1r/DjkTMcYwPo2NTGtEIv5hXn80ZoyNTyj2ZVvFIF2v/Y22+VkqwR9NGE+ZRYOE575vZAg=="
 }
