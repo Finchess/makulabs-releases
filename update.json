@@ -1,12 +1,10 @@
 {
-    "version":  "0.6.0",
-    "sha256":  "6617bc91b6d26a1107308e113dd98ef4817ab2be2c27333878eca260fef9b859",
+    "version":  "0.7.0",
+    "sha256":  "bf37ef9cf8a50f81f51394d744e9e05176530c735929b02a6a740850346c8f63",
     "notes":  [
-                  "Shows what Microsoft Defender found, and warns you if Defender is turned off",
-                  "Notices new Windows services, scheduled tasks and hidden startup entries",
-                  "A timeline for each alert, plus search in older alerts and a copy button",
-                  "Alerts marked as safe stay that way after a restart",
-                  "A new look and icon, and a \"This is safe\" button on alerts"
+                  "An icon next to the clock shows whether MakuLabs is watching. Closing the window leaves it there",
+                  "A new Online page shows which programs went online. Where they connected is not listed",
+                  "Going online now adds to an alert when the same program did other suspicious things"
               ],
-    "signature":  "EhGEd36PXJvs5plf6PVARQHk5MxvhnzElh3rgrt6P8j2MpY8NXrI4maWfCYvKe+S73vG0Vnb7MmDPM5VApXQAQ=="
+    "signature":  "nnzgmXqEnmkuPDIQ5fa/EkTvbJQEpVJZux4lLQK/3MdH7VNwWiX+uH773RvpDS7tRu11Y83vQynfBo6nhhReDw=="
 }
